@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  },
+  "scripts": {},
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "winston": "^3.19.0"
+  }
+}
