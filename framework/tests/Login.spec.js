@@ -23,6 +23,7 @@ await loginPage.LoginWithInvalidCredentials();
 await expect(page.getByText(/locked out/i)).toBeVisible();
 const message=await loginPage.Invalidcredmessage.innerText();
 expect(message).toContain('Sorry, this user has been locked out.')
+console.log("verifoed login");
 })
  
     
